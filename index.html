@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trevor Kkaaya · Cloud, Data &amp; AI</title>
+  <meta name="description" content="Trevor Kkaaya is a Computer Science master's student at Northeastern University in Seattle who builds cloud, data and AI projects and explains them clearly. Open to Summer 2027 internships." />
+  <meta property="og:title" content="Trevor Kkaaya · Cloud, Data & AI" />
+  <meta property="og:description" content="I turn technical complexity into clear, useful solutions. Open to Summer 2027 internships." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile-pic.jpg" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111214'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' text-anchor='middle' fill='%23fff'%3ETK%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" id="nav" aria-label="Main">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark">TK</span><span>Trevor Kkaaya</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-end">
+        <a class="btn btn-small" href="assets/Trevor_Kkaaya_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- Hero -->
+    <header class="hero wrap" id="top">
+      <div class="hero-text">
+        <p class="pill"><span class="dot" aria-hidden="true"></span>Open to Summer 2027 internships &amp; co-ops</p>
+        <h1>I turn technical complexity into <em>clear, useful</em> solutions.</h1>
+        <p class="lede">
+          Hi, I'm Trevor! <span class="wave" aria-hidden="true">👋</span> I'm a Computer Science master's student at
+          Northeastern in Seattle. I build cloud, data and AI projects, and I've spent 4+ years helping people with the
+          technology they rely on every day.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects">See my projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/profile-pic.jpg" alt="Trevor Kkaaya smiling, arms crossed" width="1000" height="1000" />
+        <figcaption><span class="dot" aria-hidden="true"></span>Seattle, WA</figcaption>
+      </figure>
+    </header>
+
+    <!-- Quick numbers -->
+    <section class="wrap stats" aria-label="Quick numbers">
+      <div class="stat reveal">
+        <strong data-count="600" data-prefix="$" data-suffix="K">$600K</strong>
+        <span>in new deposits I brought in at TD Bank</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="1.58" data-decimals="2" data-suffix="M">1.58M</strong>
+        <span>crime records in my CrimeRadar data pipeline</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="200" data-suffix="+">200+</strong>
+        <span>people using Smart Travel, my AI trip planner</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="99" data-suffix="%">99%</strong>
+        <span>customer satisfaction in tech support at Domino's</span>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section wrap" id="projects">
+      <div class="section-head reveal">
+        <p class="label">Projects</p>
+        <h2>Things I've <em>built</em></h2>
+      </div>
+
+      <div class="role-picker reveal" role="radiogroup" aria-label="Show the projects that fit a role">
+        <span class="picker-q">Hiring for</span>
+        <button class="chip is-on" role="radio" aria-checked="true" data-role="all">Everything</button>
+        <button class="chip" role="radio" aria-checked="false" data-role="solutions">Solutions &amp; Cloud</button>
+        <button class="chip" role="radio" aria-checked="false" data-role="data">Data</button>
+        <button class="chip" role="radio" aria-checked="false" data-role="software">Software</button>
+        <button class="chip" role="radio" aria-checked="false" data-role="ai">AI / ML</button>
+      </div>
+      <p class="role-note" id="roleNote" aria-live="polite"></p>
+
+      <div class="project-grid" id="projectGrid"></div>
+      <noscript><p>See all my code on <a href="https://github.com/Trevorkaaya21">GitHub</a>.</p></noscript>
+    </section>
+
+    <!-- Experience -->
+    <section class="section wrap" id="experience">
+      <div class="section-head reveal">
+        <p class="label">Experience</p>
+        <h2>Where I learned to <em>listen</em> first</h2>
+        <p class="sub">Two customer-facing jobs taught me to understand the problem before reaching for a fix.</p>
+      </div>
+
+      <div class="jobs">
+        <article class="job reveal">
+          <div class="job-when">2022 – 2026</div>
+          <div class="job-body">
+            <h3>Technical Support Representative <span>Domino's</span></h3>
+            <p class="job-meta">Boston, MA · January 2022 – July 2026</p>
+            <p class="job-sum">Kept the ordering systems and store technology running across 4 stores.</p>
+            <ul class="nums">
+              <li><strong>10+</strong> issues solved a day</li>
+              <li><strong>99%</strong> customer satisfaction</li>
+              <li><strong>&lt;25 min</strong> to bring online ordering back at 3 stores</li>
+            </ul>
+            <details class="more">
+              <summary>How I did it</summary>
+              <ul>
+                <li>Tracked down problems with SQL queries, application logs and remote diagnostics, then restored the
+                  systems stores depend on.</li>
+                <li>During an outage, investigated the application errors and isolated the fault so 3 stores could
+                  take online orders again in under 25 minutes.</li>
+                <li>Wrote up 50+ recurring issues and their fixes in ServiceNow, giving our 5-person support team
+                  ready-made troubleshooting steps.</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-when">2024 – 2025</div>
+          <div class="job-body">
+            <h3>Banking Associate <span>TD Bank</span></h3>
+            <p class="job-meta">Peabody, MA · August 2024 – June 2025</p>
+            <p class="job-sum">Asked good questions, then matched customers with the solutions that fit them.</p>
+            <ul class="nums">
+              <li><strong>$600K</strong> new deposits in 6 months, 60% over target</li>
+              <li><strong>#2</strong> of 45 banking associates</li>
+              <li><strong>98%</strong> customer satisfaction</li>
+            </ul>
+            <details class="more">
+              <summary>How I did it</summary>
+              <ul>
+                <li>Learned each customer's financial needs and recommended tailored solutions, bringing in $600,000
+                  in new deposits within six months.</li>
+                <li>Reached 200% of my first-quarter referral goal, ranking #2 of 45 associates, then averaged 125% of
+                  target after that.</li>
+                <li>Helped 20+ customers a day with digital banking, account access and transaction issues, with clear
+                  step-by-step guidance.</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section wrap" id="skills">
+      <div class="section-head reveal">
+        <p class="label">Skills</p>
+        <h2>My <em>toolkit</em></h2>
+        <p class="sub">Tap any skill to see where I've actually used it.</p>
+      </div>
+
+      <div class="skill-groups" id="skillGroups"></div>
+      <div class="evidence" id="evidence" aria-live="polite">
+        <span class="evidence-hint">👆 Pick a skill above</span>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section wrap" id="education">
+      <div class="section-head reveal">
+        <p class="label">Education</p>
+        <h2>Always <em>learning</em></h2>
+      </div>
+
+      <div class="edu-grid">
+        <article class="edu reveal">
+          <p class="edu-when">Now · Expected May 2028</p>
+          <h3>Northeastern University</h3>
+          <p>Master of Science in Computer Science · Seattle, WA</p>
+          <p class="gpa"><strong>4.0</strong> / 4.0 GPA</p>
+          <p class="edu-small">Coursework: Fundamentals of Cloud Computing, Database Systems, Programming Design Paradigm</p>
+        </article>
+        <article class="edu reveal">
+          <p class="edu-when">Graduated · May 2026</p>
+          <h3>Salem State University</h3>
+          <p>Bachelor of Science in Computer Science, Minor in Mathematics · Salem, MA</p>
+          <p class="gpa"><strong>3.77</strong> / 4.0 GPA</p>
+          <p class="edu-small">Magna Cum Laude · Upsilon Pi Epsilon · Alpha Lambda Delta</p>
+        </article>
+      </div>
+
+      <div class="leaders reveal">
+        <p class="leaders-title">Leadership at Salem State</p>
+        <ul>
+          <li><strong>1,000+</strong> students and families guided as an Orientation Leader</li>
+          <li><strong>80+</strong> residents supported as a Resident Assistant</li>
+          <li><strong>$10K+</strong> budget managed as Black Student Union Treasurer</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section wrap" id="about">
+      <div class="section-head reveal">
+        <p class="label">About me</p>
+        <h2>Beyond the <em>code</em></h2>
+      </div>
+
+      <div class="about">
+        <button class="photo-stack reveal" id="photoStack" aria-label="Shuffle photos">
+          <img class="photo photo-back" src="assets/about-pic.jpg" alt="Trevor picking apples in an orchard" loading="lazy" />
+          <img class="photo photo-front" src="assets/picture.jpg" alt="Trevor in front of the Bean in Chicago" loading="lazy" />
+          <span class="photo-hint">Tap to shuffle</span>
+        </button>
+
+        <div class="about-cards">
+          <article class="about-card reveal">
+            <span class="about-emoji" aria-hidden="true">🍜</span>
+            <div>
+              <h3>I'll try it at least once</h3>
+              <p>My favorite way to get to know a new place is through its food. I love finding local spots, trying
+                dishes I've never had, and learning the stories behind them.</p>
+            </div>
+          </article>
+
+          <article class="about-card reveal">
+            <span class="about-emoji" aria-hidden="true">⚽</span>
+            <div>
+              <h3>Manchester United, through everything</h3>
+              <p>Optimism is basically a technical requirement. This season's completely scientific prediction: GTA is
+                launching, so United are winning the league. I don't make the rules.</p>
+              <div class="meter">
+                <button class="btn btn-small btn-ghost" id="meterBtn">Run my prediction model</button>
+                <div class="meter-bar" aria-hidden="true"><span id="meterFill"></span></div>
+                <p class="meter-text" id="meterText" aria-live="polite">Title confidence: not yet calculated</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact wrap reveal" id="contact">
+      <p class="label">Contact</p>
+      <h2>Let's <em>talk</em></h2>
+      <p class="sub">I'm looking for Summer 2027 internships and co-ops in solutions engineering, cloud, data and
+        software. Email is the quickest way to reach me.</p>
+      <div class="contact-actions">
+        <button class="btn" id="copyEmail" data-email="kkaayatrevor@gmail.com">
+          <span id="copyLabel">Copy my email</span>
+        </button>
+        <a class="btn btn-ghost" href="mailto:kkaayatrevor@gmail.com">Send an email</a>
+      </div>
+      <p class="contact-links">
+        <a href="https://www.linkedin.com/in/trevor-kkaaya/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/Trevorkaaya21" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="assets/Trevor_Kkaaya_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© 2026 Trevor Kkaaya · Seattle, WA</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- Project details open here -->
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <div class="modal-inner" id="modalBody"></div>
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
